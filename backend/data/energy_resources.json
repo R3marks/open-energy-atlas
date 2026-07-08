@@ -1,0 +1,46 @@
+[
+  {
+    "id": "incoming-solar-earth",
+    "name": "Incoming solar radiation at Earth",
+    "resource_type": "solar",
+    "theoretical_power_tw": 174000,
+    "technical_power_tw": null,
+    "practical_notes": "This is the sunlight intercepted at the top of the atmosphere, not usable electricity. Atmosphere, clouds, night, seasonality, conversion efficiency, land, grids, and storage turn this abundance into an engineering problem.",
+    "geography": "Planetary",
+    "source_ids": ["nasa-earth-energy-budget"],
+    "uncertainty": "medium"
+  },
+  {
+    "id": "absorbed-solar-earth",
+    "name": "Solar energy absorbed by Earth system",
+    "resource_type": "solar",
+    "theoretical_power_tw": 122000,
+    "technical_power_tw": null,
+    "practical_notes": "Roughly 70 percent of incoming solar radiation is absorbed by atmosphere, land, and ocean; the rest is reflected. This drives weather, climate, wind, waves, and the water cycle.",
+    "geography": "Planetary",
+    "source_ids": ["nasa-earth-energy-budget"],
+    "uncertainty": "medium"
+  },
+  {
+    "id": "north-sea-offshore-wind",
+    "name": "North Sea offshore wind resource",
+    "resource_type": "wind",
+    "theoretical_power_tw": null,
+    "technical_power_tw": null,
+    "practical_notes": "High average wind speeds and shallow waters make the North Sea one of Europe's strongest offshore wind regions. Phase 0 marks it qualitatively; later work should ingest wind speed rasters and lease/capacity data.",
+    "geography": "North Sea",
+    "source_ids": ["desnz-uk-energy-in-brief-2025"],
+    "uncertainty": "high"
+  },
+  {
+    "id": "civilization-energy-demand",
+    "name": "Civilization-scale current energy demand",
+    "resource_type": "abstract",
+    "theoretical_power_tw": 20,
+    "technical_power_tw": null,
+    "practical_notes": "Humanity's current primary energy use is roughly 20 TW average. This is the comparison anchor for planetary energy flows.",
+    "geography": "World",
+    "source_ids": ["energy-institute-statistical-review-2026"],
+    "uncertainty": "medium"
+  }
+]

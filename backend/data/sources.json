@@ -1,0 +1,42 @@
+[
+  {
+    "id": "iea-global-energy-review-2026",
+    "title": "Global Energy Review 2026",
+    "publisher": "International Energy Agency",
+    "url": "https://www.iea.org/reports/global-energy-review-2026/key-findings",
+    "accessed_at": "2026-07-08",
+    "notes": "Used for current global energy transition context and recent clean-energy growth framing."
+  },
+  {
+    "id": "energy-institute-statistical-review-2026",
+    "title": "Statistical Review of World Energy 2026",
+    "publisher": "Energy Institute",
+    "url": "https://www.energyinst.org/statistical-review",
+    "accessed_at": "2026-07-08",
+    "notes": "Primary candidate source for global primary energy, fuels, and emissions time series."
+  },
+  {
+    "id": "desnz-uk-energy-in-brief-2025",
+    "title": "UK Energy in Brief 2025",
+    "publisher": "Department for Energy Security and Net Zero",
+    "url": "https://www.gov.uk/government/statistics/uk-energy-in-brief-2025",
+    "accessed_at": "2026-07-08",
+    "notes": "Official UK summary statistics for energy consumption, production, electricity, and renewables."
+  },
+  {
+    "id": "nasa-earth-energy-budget",
+    "title": "The Earth's Radiation Budget",
+    "publisher": "NASA Earth Observatory",
+    "url": "https://earthobservatory.nasa.gov/features/EnergyBalance",
+    "accessed_at": "2026-07-08",
+    "notes": "Background source for incoming solar radiation and planetary energy balance."
+  },
+  {
+    "id": "ember-global-electricity-review-2026",
+    "title": "Global Electricity Review 2026",
+    "publisher": "Ember",
+    "url": "https://ember-climate.org/insights/research/global-electricity-review-2026/",
+    "accessed_at": "2026-07-08",
+    "notes": "Candidate source for global electricity generation mix and renewable electricity trends."
+  }
+]

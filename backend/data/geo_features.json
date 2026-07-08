@@ -1,0 +1,54 @@
+[
+  {
+    "id": "world-energy-anchor",
+    "name": "World Energy Demand",
+    "feature_type": "resource",
+    "latitude": 0,
+    "longitude": 0,
+    "radius_km": 700,
+    "color": "#f97316",
+    "metric_ids": ["world-primary-energy-2025", "world-primary-energy-average-power-2025", "world-fossil-primary-share-2025"],
+    "resource_ids": ["civilization-energy-demand"],
+    "description": "A symbolic anchor for current civilization-scale energy use.",
+    "learning_marker_ids": ["primary-vs-final-energy", "unit-conversion"]
+  },
+  {
+    "id": "earth-solar-flow",
+    "name": "Solar Flow Around Earth",
+    "feature_type": "orbit",
+    "latitude": 12,
+    "longitude": -45,
+    "radius_km": 1200,
+    "color": "#facc15",
+    "metric_ids": [],
+    "resource_ids": ["incoming-solar-earth", "absorbed-solar-earth"],
+    "description": "A symbolic marker for incoming solar radiation, the dominant energy flow into the Earth system.",
+    "learning_marker_ids": ["theoretical-vs-useful-energy"]
+  },
+  {
+    "id": "united-kingdom",
+    "name": "United Kingdom",
+    "feature_type": "country",
+    "latitude": 54.5,
+    "longitude": -2.5,
+    "radius_km": 320,
+    "color": "#38bdf8",
+    "metric_ids": ["uk-final-energy-consumption-2024", "uk-renewable-electricity-generation-2024", "uk-renewable-electricity-share-2024"],
+    "resource_ids": [],
+    "description": "The first country anchor for comparing a national energy system with global totals.",
+    "learning_marker_ids": ["energy-geography"]
+  },
+  {
+    "id": "dogger-bank",
+    "name": "Dogger Bank / North Sea Wind",
+    "feature_type": "region",
+    "latitude": 54.8,
+    "longitude": 2.3,
+    "radius_km": 260,
+    "color": "#22c55e",
+    "metric_ids": [],
+    "resource_ids": ["north-sea-offshore-wind"],
+    "description": "A starter marker for offshore wind curiosity: strong winds, shallow waters, major infrastructure, and many constraints.",
+    "learning_marker_ids": ["raster-data", "capacity-factor"]
+  }
+]

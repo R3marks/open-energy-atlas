@@ -1,0 +1,86 @@
+[
+  {
+    "id": "world-primary-energy-2025",
+    "name": "World primary energy consumption",
+    "value": 620,
+    "unit": "EJ/year",
+    "year": 2025,
+    "geography": "World",
+    "category": "demand",
+    "source_ids": ["energy-institute-statistical-review-2026", "iea-global-energy-review-2026"],
+    "uncertainty": "medium",
+    "notes": "Seed order-of-magnitude estimate. Replace with exact Energy Institute/IEA value during data pipeline work."
+  },
+  {
+    "id": "world-primary-energy-average-power-2025",
+    "name": "World primary energy consumption as average power",
+    "value": 19.7,
+    "unit": "TW average",
+    "year": 2025,
+    "geography": "World",
+    "category": "demand",
+    "source_ids": ["energy-institute-statistical-review-2026"],
+    "uncertainty": "medium",
+    "notes": "Derived from roughly 620 EJ/year using 1 EJ/year = 0.0317 TW average."
+  },
+  {
+    "id": "world-electricity-generation-2025",
+    "name": "World electricity generation",
+    "value": 30000,
+    "unit": "TWh/year",
+    "year": 2025,
+    "geography": "World",
+    "category": "supply",
+    "source_ids": ["ember-global-electricity-review-2026", "iea-global-energy-review-2026"],
+    "uncertainty": "medium",
+    "notes": "Rounded seed estimate for current global annual electricity generation."
+  },
+  {
+    "id": "world-fossil-primary-share-2025",
+    "name": "Fossil fuels share of primary energy",
+    "value": 80,
+    "unit": "percent",
+    "year": 2025,
+    "geography": "World",
+    "category": "mix",
+    "source_ids": ["energy-institute-statistical-review-2026", "iea-global-energy-review-2026"],
+    "uncertainty": "medium",
+    "notes": "Rounded seed estimate. The exact share depends on primary energy accounting method."
+  },
+  {
+    "id": "uk-final-energy-consumption-2024",
+    "name": "UK final energy consumption",
+    "value": 128.1,
+    "unit": "Mtoe/year",
+    "year": 2024,
+    "geography": "United Kingdom",
+    "category": "demand",
+    "source_ids": ["desnz-uk-energy-in-brief-2025"],
+    "uncertainty": "low",
+    "notes": "Official UK final energy consumption summary figure from UK Energy in Brief style reporting."
+  },
+  {
+    "id": "uk-renewable-electricity-generation-2024",
+    "name": "UK renewable electricity generation",
+    "value": 143.7,
+    "unit": "TWh/year",
+    "year": 2024,
+    "geography": "United Kingdom",
+    "category": "supply",
+    "source_ids": ["desnz-uk-energy-in-brief-2025"],
+    "uncertainty": "low",
+    "notes": "Renewables generated about half of UK electricity in 2024."
+  },
+  {
+    "id": "uk-renewable-electricity-share-2024",
+    "name": "UK renewable share of electricity generation",
+    "value": 50.4,
+    "unit": "percent",
+    "year": 2024,
+    "geography": "United Kingdom",
+    "category": "mix",
+    "source_ids": ["desnz-uk-energy-in-brief-2025"],
+    "uncertainty": "low",
+    "notes": "Renewables share of UK electricity generation in 2024."
+  }
+]

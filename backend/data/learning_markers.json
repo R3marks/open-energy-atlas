@@ -1,0 +1,50 @@
+[
+  {
+    "id": "primary-vs-final-energy",
+    "title": "Primary vs final energy",
+    "concept": "Energy accounting",
+    "summary": "Primary energy measures energy before conversion losses. Final energy measures what reaches end users. This distinction changes how fossil, nuclear, and renewable systems appear in charts.",
+    "status": "active",
+    "anchors": ["world-energy-anchor"]
+  },
+  {
+    "id": "unit-conversion",
+    "title": "Energy units",
+    "concept": "Order-of-magnitude reasoning",
+    "summary": "EJ/year, TWh/year, Mtoe, and average TW are different ways of saying how much energy flows through a system. Converting between them is the first superpower.",
+    "status": "active",
+    "anchors": ["world-energy-anchor"]
+  },
+  {
+    "id": "theoretical-vs-useful-energy",
+    "title": "Theoretical vs useful energy",
+    "concept": "Constraint ladder",
+    "summary": "The Earth receives vastly more solar power than civilization uses, but usable electricity is limited by conversion, timing, location, materials, grids, storage, finance, and politics.",
+    "status": "active",
+    "anchors": ["earth-solar-flow"]
+  },
+  {
+    "id": "energy-geography",
+    "title": "Energy is spatial",
+    "concept": "Geospatial systems",
+    "summary": "Demand, resources, infrastructure, weather, sea depth, land ownership, and planning rules all live in space. The globe is a reasoning tool, not just a nice visual.",
+    "status": "active",
+    "anchors": ["united-kingdom"]
+  },
+  {
+    "id": "raster-data",
+    "title": "Raster data",
+    "concept": "GIS",
+    "summary": "A raster is a grid of values over space, like wind speed, solar irradiance, elevation, or sea depth. Later, these grids can become map layers and feasibility inputs.",
+    "status": "active",
+    "anchors": ["dogger-bank"]
+  },
+  {
+    "id": "capacity-factor",
+    "title": "Capacity factor",
+    "concept": "Power systems",
+    "summary": "A generator's nameplate capacity is not its annual output. Capacity factor estimates how much it actually produces over time relative to running full power constantly.",
+    "status": "active",
+    "anchors": ["dogger-bank"]
+  }
+]
